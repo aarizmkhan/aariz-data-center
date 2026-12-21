@@ -1,0 +1,20 @@
+---
+title: Home
+---
+<h1>Turning small and old computers into a working data center</h1>
+<p class="lead">I'm Aariz, a high school student. This site records how the lab is built, what breaks, and what I learn from fixing it.</p>
+<div class="rack" role="list" aria-label="Lab computers and their status">
+{% for n in site.data.nodes %}<div class="unit {{ n.status }}" role="listitem"><span class="led" aria-hidden="true"></span><b>{{ n.name }}</b><span class="what">{{ n.machine }}<small>{{ n.job }}</small></span><em>{{ n.label }}</em></div>
+{% endfor %}</div>
+<h2>The goal</h2>
+<p>Run a small language model on our own hardware that can answer the family's questions, then grow the lab into a cluster that keeps working when one computer fails.</p>
+<h2>The plan</h2>
+<ol>
+<li><strong>Build:</strong> install Ubuntu Server on every node, with fixed addresses and secure logins.</li>
+<li><strong>Model:</strong> run a small language model on node1, with a chat page for the house.</li>
+<li><strong>Operate:</strong> add monitoring, backups and power measurements.</li>
+<li><strong>Cluster:</strong> move the services to Kubernetes and test what happens when a node goes down.</li>
+<li><strong>Research:</strong> use the lab for a data project. One idea is predicting areas at high risk of wildfire.</li>
+</ol>
+<h2>Latest from the journal</h2>
+<ul>{% for p in site.posts limit:3 %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a>, {{ p.date | date: "%B %-d, %Y" }}</li>{% endfor %}</ul>

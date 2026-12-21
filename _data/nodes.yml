@@ -1,0 +1,42 @@
+# Edit this file to update the rack on the home page and the tables on The lab page.
+# status is one of: running, planned, testing
+- name: node1
+  machine: Lenovo ThinkCentre M920x
+  address: 192.168.254.11
+  memory: to be recorded
+  disk: 256 GB NVMe SSD
+  job: Runs the language model and chat page
+  status: running
+  label: Ubuntu installed
+- name: node2
+  machine: Lenovo ThinkCentre mini PC
+  address: 192.168.254.12
+  memory: to be recorded
+  disk: to be recorded
+  job: Database and document search
+  status: planned
+  label: Next to install
+- name: node3
+  machine: Lenovo ThinkCentre mini PC
+  address: 192.168.254.13
+  memory: to be recorded
+  disk: to be recorded
+  job: Monitoring
+  status: planned
+  label: Next to install
+- name: node4
+  machine: HP Envy TouchSmart laptop, Core i7
+  address: 192.168.254.14
+  memory: to be recorded
+  disk: 1 TB hard drive
+  job: Backups
+  status: running
+  label: Ubuntu installed
+- name: node5
+  machine: Sony VAIO laptop, Core 2 T5600
+  address: 192.168.254.15
+  memory: 2.49 GB
+  disk: to be recorded
+  job: Linux practice
+  status: testing
+  label: Boot problem open

@@ -1,0 +1,9 @@
+title: Home Data Center
+description: A student-built lab of small computers, documented from the first boot.
+author: Aariz
+permalink: /journal/:year-:month-:day-:title/
+timezone: America/Chicago
+exclude: [README.md]
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
