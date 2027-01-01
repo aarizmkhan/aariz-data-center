@@ -26,10 +26,10 @@ On the ThinkCentres, press F1 at power-on:
 
 | Field | Value |
 |---|---|
-| Subnet | 192.168.254.0/24 |
+| Subnet | 192.168.4.0/24 |
 | Address | the node's address from [The lab]({{ '/lab/' | relative_url }}) |
-| Gateway | 192.168.254.254 |
-| Name servers | 192.168.254.254, 1.1.1.1 |
+| Gateway | 192.168.4.1 |
+| Name servers | 192.168.4.1, 1.1.1.1 |
 
 {:start="3"}
 3. Use the entire disk with LVM, then edit `ubuntu-lv` to the maximum size.
@@ -48,6 +48,10 @@ sudo mkdir -p /etc/systemd/logind.conf.d
 printf '[Login]\nHandleLidSwitch=ignore\nHandleLidSwitchExternalPower=ignore\n' | sudo tee /etc/systemd/logind.conf.d/lid.conf
 sudo reboot
 ```
+
+## Changing a node's address later
+
+Edit `/etc/netplan/50-cloud-init.yaml`, set the new address, gateway and name servers, then run `sudo netplan apply`.
 
 ## Checklist for each node
 

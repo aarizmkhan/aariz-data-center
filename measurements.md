@@ -2,7 +2,7 @@
 title: Measurements
 permalink: /measurements/
 ---
-Nothing has been measured yet. Results go here with the date and the method, including the disappointing ones.
+Nothing has been measured yet. Each test gets an ID (EXP-001, EXP-002) and records the date, setup, method and result, including disappointing ones.
 
 ## Power
 
