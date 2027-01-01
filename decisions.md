@@ -54,6 +54,15 @@ Each significant choice is recorded with the options considered and the reason. 
 - **Rationale:** it is free, keeps every change in history, and can be shared with reviewers.
 - **Consequence:** nothing private goes on the site: passwords, keys, the home's public IP address, serial numbers, full name or school.
 
+## DEC-007: Work in pairs: one operator, one reviewer
+
+- **Date:** 2026-12-31
+- **Context:** configuration mistakes (ISSUE-007, ISSUE-008) were easy to make and hard to spot alone.
+- **Options:** one person works alone, or two people work together with separate roles.
+- **Decision:** for configuration changes, one person types (the operator) and the other reads the screen and checks each line and its output (the reviewer) before it is applied.
+- **Rationale:** a second reader catches errors before they take effect. Professional teams use the same idea in pair programming and change reviews.
+- **Consequence:** sessions are slightly slower, with fewer mistakes to undo.
+
 ## Template
 
 ```

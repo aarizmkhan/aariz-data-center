@@ -51,7 +51,30 @@ sudo reboot
 
 ## Changing a node's address later
 
-Edit `/etc/netplan/50-cloud-init.yaml`, set the new address, gateway and name servers, then run `sudo netplan apply`.
+1. Open the file: `sudo nano /etc/netplan/50-cloud-init.yaml` (use `ls /etc/netplan` to find its name).
+2. Set the address, gateway and name servers:
+
+```yaml
+network:
+  version: 2
+  ethernets:
+    eno2:                      # check the name with: ip a
+      addresses:
+        - 192.168.4.11/24
+      routes:
+        - to: default
+          via: 192.168.4.1
+      nameservers:
+        addresses:
+          - 192.168.4.1        # no /24 on name servers
+          - 1.1.1.1
+```
+
+3. Save (Ctrl+O, Enter) and exit (Ctrl+X). Use spaces, never Tab.
+4. Apply and test: `sudo netplan apply`, then `ping -c 3 192.168.4.1`.
+5. Check the node's name too: `hostname`.
+
+Work in pairs for this step: one person types, the other checks each line (DEC-007).
 
 ## Checklist for each node
 

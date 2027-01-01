@@ -69,6 +69,9 @@ Terms met during the project, in simple language. Entries are updated as underst
 **Netplan** (2026-12-31)
 : Ubuntu's network settings file, in `/etc/netplan/`. Applied with `sudo netplan apply`.
 
+**YAML** (2026-12-31)
+: A text format for settings where indentation (spaces) shows structure. Netplan files use it, so wrong spacing breaks them.
+
 **Ping** (2026-12-20)
 : A command that checks whether another device answers on the network.
 
@@ -85,6 +88,15 @@ Terms met during the project, in simple language. Entries are updated as underst
 
 **Firewall (ufw)** (2026-12-26)
 : Rules about which network connections a computer accepts. `ufw` is Ubuntu's simple firewall tool.
+
+**Hostname** (2026-12-31)
+: A computer's name on the network, such as `node3`. Shown by the `hostname` command and changed with `hostnamectl` (ISSUE-008).
+
+**nano** (2026-12-31)
+: A simple text editor in the terminal. Ctrl+O saves, Ctrl+X exits.
+
+**Pair work (operator and reviewer)** (2026-12-31)
+: One person makes a change while a second checks it before it takes effect (DEC-007).
 
 **sudo** (2026-12-20)
 : Runs one command with administrator rights.
