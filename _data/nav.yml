@@ -1,6 +1,10 @@
 - {title: Home, url: /}
 - {title: The lab, url: /lab/}
 - {title: Build guide, url: /build-guide/}
-- {title: Problems solved, url: /problems/}
+- {title: Problems, url: /problems/}
 - {title: Measurements, url: /measurements/}
+- {title: Decisions, url: /decisions/}
+- {title: Glossary, url: /glossary/}
+- {title: Roadmap, url: /roadmap/}
 - {title: Journal, url: /journal/}
+- {title: About, url: /about/}

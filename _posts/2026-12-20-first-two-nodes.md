@@ -8,7 +8,7 @@ title: The first two nodes
 - Installed Ubuntu on the HP Envy laptop as node4.
 - Tried the Sony VAIO as node5. It stopped at GRUB, so that one is still open.
 
-The details are in [Problems solved]({{ '/problems/' | relative_url }}).
+The details are in [Problems]({{ '/problems/' | relative_url }}).
 
 ## What's next
 

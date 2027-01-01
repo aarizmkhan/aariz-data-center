@@ -31,3 +31,20 @@ Everything here is public, and old versions stay visible in the history.
 - Passwords, keys, tokens and Wi-Fi details
 - The home's public IP address, and serial numbers
 - Full name, school, street address, phone number, or photos that show them
+
+## Journal entry template
+
+    ---
+    title: Short title
+    ---
+    **Phase:**
+
+    ## What was done
+    ## Not finished
+    ## Approaches that didn't work
+    ## Decisions (link DEC-xxx)
+    ## Problems (link ISSUE-xxx)
+    ## What I learned
+    ## Next
+
+Use the same IDs across pages: `ISSUE-xxx` in problems.md, `DEC-xxx` in decisions.md, `EXP-xxx` in measurements.md.

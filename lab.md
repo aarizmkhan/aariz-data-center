@@ -20,7 +20,7 @@ The nodes connect through a TP-Link TL-SG108E, an 8-port managed switch.
 {% for n in site.data.nodes %}{% assign x = forloop.index0 | times: 170 | plus: 90 %}<text x="{{ x }}" y="224" font-weight="600">{{ n.name }}</text><text x="{{ x }}" y="244" font-size="13">{{ n.address }}</text>{% endfor %}</g>
 </svg></div>
 
-These are private addresses, so they only work inside the house. The router hands out addresses automatically from .64 upward, which keeps .11 to .15 free for the servers.
+These are private addresses, so they only work inside the house. The servers use fixed addresses from .11 to .14, kept outside the range the router hands out automatically. node5 is left out for now.
 
 ## Why these choices
 
