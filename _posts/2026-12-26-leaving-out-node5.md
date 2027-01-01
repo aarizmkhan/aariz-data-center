@@ -1,8 +1,6 @@
 ---
 title: Leaving out node5
 ---
-> *Drafted by Claude from the session, then reviewed. Retrospective entry.*
-
 **Phase:** 1, Build the nodes
 
 ## What was done

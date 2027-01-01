@@ -1,8 +1,6 @@
 ---
 title: A new router breaks the network
 ---
-> *Drafted by Claude from the session, then reviewed. Retrospective entry.*
-
 **Phase:** 1, Build the nodes
 
 ## What was done
@@ -58,8 +56,6 @@ ping -c 3 192.168.4.1
 - Run the first model test on node1 (EXP-001).
 
 ## What I learned
-
-> *Notes from the team, written up formally.*
 
 - **Teamwork matters in infrastructure work.** Setting up several machines involves long sequences of precise steps, and mistakes are easy to miss when working alone.
 - **Working in pairs reduces errors.** One person types the commands and configuration, while the second reads the screen and checks each line and its output before moving on. This is similar to pair programming and the "four-eyes" review used in professional operations teams. It caught mistakes such as a wrong address and a misplaced `/24` before they were applied (DEC-007).
