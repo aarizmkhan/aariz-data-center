@@ -43,15 +43,16 @@ sudo netplan apply
 ping -c 3 192.168.4.1
 ```
 
+## Result
+
+- All four nodes were reachable from the laptop at their new addresses, 192.168.4.11 to .14. ISSUE-007 is resolved.
+
 ## Not finished
 
-- Ping and SSH from the laptop to each node haven't been confirmed (ISSUE-007 stays open).
 - The hostname correction on node3 hasn't been confirmed (ISSUE-008).
-- node2 and node3 still need the same netplan change.
 
 ## Next
 
-- Finish the netplan change on every node, then ping and SSH to 192.168.4.11 to .14 from the laptop.
 - Update `/etc/hosts` on every node with the new addresses.
 - Run the first model test on node1 (EXP-001).
 

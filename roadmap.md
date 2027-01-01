@@ -13,9 +13,9 @@ Status is based only on what has actually been done and checked.
 | Install Ubuntu on node2 | Done 2026-12-22, SSH not yet tested (ISSUE-005) |
 | Install Ubuntu on node3 | Done 2026-12-25, logged in; named node4 by mistake (ISSUE-008) |
 | node5 | Left out (DEC-004) |
-| Move nodes to the new router's addresses | In progress: node1 and node4 edited (ISSUE-007) |
+| Move nodes to the new router's addresses | Done 2026-12-31 (ISSUE-007) |
 | Fix node3's hostname | Planned (ISSUE-008) |
-| SSH from the laptop to every node | Not started |
+| Reach every node from the laptop | Done 2026-12-31 |
 | Names in `/etc/hosts` on every node | Not started |
 | Firewall on every node | Not started |
 | node4 stays awake with the lid closed | Not confirmed |
