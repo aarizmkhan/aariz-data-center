@@ -109,6 +109,18 @@ Terms met during the project, in simple language. Entries are updated as underst
 **Ollama** (2026-12-21)
 : A tool that downloads and runs language models on your own computer.
 
+**API and port** (2027-01-01)
+: An API is a way for programs to talk to another program. A port is a numbered door on a computer for one service. Ollama's API uses port 11434.
+
+**127.0.0.1 (localhost)** (2027-01-01)
+: An address that always means "this same computer". A service listening only there can't be reached from other devices.
+
+**systemd service** (2027-01-01)
+: A program that Ubuntu starts automatically at boot and restarts if it stops. Ollama installs itself as one.
+
+**Pipe (`|`)** (2027-01-01)
+: Sends the output of one command into another. `curl ... | sh` downloads a script and runs it (ISSUE-009).
+
 **Tokens per second** (2026-12-21)
 : How fast a model writes. A token is about three quarters of a word.
 
