@@ -6,7 +6,7 @@ This is a student project to build a small data center at home and use it for AI
 
 ## How the record is written
 
-- **Journal entries** record what was done, what went wrong, and what comes next. Early entries were drafted by an AI assistant (Claude) from the setup sessions, then reviewed. Each entry says so. "What I learned" is always written by Aariz.
+- **Journal entries** record what was done, what went wrong, and what comes next. Some entries were drafted with help from an AI assistant from the setup sessions, then reviewed. "What I learned" comes from Aariz's own notes.
 - **Problems** keep the whole troubleshooting path, including attempts that failed.
 - **Decisions** record each significant choice and the reason for it.
 - **Nothing is invented.** If something wasn't measured or checked, the record says so.

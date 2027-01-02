@@ -12,7 +12,8 @@ Each problem gets an ID so journal entries and decisions can refer to it. An iss
 | ISSUE-004 | Diagnostics screen opened instead of the BIOS | node2 | Fix not yet confirmed |
 | ISSUE-005 | OpenSSH option unclear during install | node3, node2 | Resolved on node3, open on node2 |
 | ISSUE-006 | VAIO freezes at "GRUB" | node5 | Open, node left out |
-| ISSUE-007 | New router, and no node answers | node1 to node4 | Open, fix planned |
+| ISSUE-007 | New router, and no node answers | node1 to node4 | Resolved |
+| ISSUE-008 | Two machines named node4 | node3 | Open, fix planned |
 
 ## ISSUE-001: USB drive missing from the boot menu
 
@@ -98,9 +99,23 @@ Each problem gets an ID so journal entries and decisions can refer to it. An iss
 - **Investigation:** on the Mac, `ipconfig getifaddr en0` showed `192.168.4.36`, and `route -n get default` showed the gateway `192.168.4.1`.
 - **Root cause:** the nodes keep fixed addresses from the old router (192.168.254.x, gateway .254). The new router uses 192.168.4.x, so they are on different networks.
 - **Alternatives considered:** change the new router to the old numbers, or change each node to the new numbers.
-- **Planned resolution:** edit each node's netplan file to 192.168.4.11 to .14 with gateway 192.168.4.1, then run `sudo netplan apply`.
-- **Validation:** pending. Ping and SSH to each node from the laptop.
+- **Resolution:** edited each node's netplan file to 192.168.4.11 to .14 with gateway 192.168.4.1, then run `sudo netplan apply`.
+- **Found during the fix (2026-12-31):** on node1 the name server had been entered as `192.168.4.1/24`. A name server is a single address, so the `/24` was removed. The installer writes the list one item per line, which is equivalent to the `[a, b]` form.
+- **Validation:** on 2026-12-31, all four nodes (192.168.4.11 to .14) were reachable from the laptop.
+- **Outcome:** resolved.
 - **Lesson:** fixed addresses depend on the router. When everything stops answering at once, check the network first.
+
+## ISSUE-008: Two machines named node4
+
+- **Date identified:** 2026-12-31
+- **Category:** Configuration
+- **Expected:** the ThinkCentre at address .13 is named `node3`.
+- **Actual:** its login screen showed `node4 login:`, the same name as the HP laptop.
+- **Investigation:** the welcome screen showed interface `eno2`, a 238 GB disk and the address 192.168.254.13, all of which match the ThinkCentre installed as node3, not the HP laptop (`eno1`, 1 TB disk).
+- **Root cause:** the wrong server name was typed on the installer's profile screen.
+- **Planned resolution:** `sudo hostnamectl set-hostname node3`, then replace `node4` with `node3` in `/etc/hosts`.
+- **Validation:** pending. `hostname` should print `node3`, and the login screen should show `node3 login:` after a restart.
+- **Lesson:** check the hostname as well as the address after every install.
 
 ## Template
 
