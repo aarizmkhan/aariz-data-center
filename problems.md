@@ -13,7 +13,8 @@ Each problem gets an ID so journal entries and decisions can refer to it. An iss
 | ISSUE-005 | OpenSSH option unclear during install | node3, node2 | Resolved on node3, open on node2 |
 | ISSUE-006 | VAIO freezes at "GRUB" | node5 | Open, node left out |
 | ISSUE-007 | New router, and no node answers | node1 to node4 | Resolved |
-| ISSUE-008 | Two machines named node4 | node3 | Open, fix planned |
+| ISSUE-008 | Two machines named node4 | node3 | Resolved |
+| ISSUE-009 | Two commands typed on one line | node1 | Resolved |
 
 ## ISSUE-001: USB drive missing from the boot menu
 
@@ -113,9 +114,22 @@ Each problem gets an ID so journal entries and decisions can refer to it. An iss
 - **Actual:** its login screen showed `node4 login:`, the same name as the HP laptop.
 - **Investigation:** the welcome screen showed interface `eno2`, a 238 GB disk and the address 192.168.254.13, all of which match the ThinkCentre installed as node3, not the HP laptop (`eno1`, 1 TB disk).
 - **Root cause:** the wrong server name was typed on the installer's profile screen.
-- **Planned resolution:** `sudo hostnamectl set-hostname node3`, then replace `node4` with `node3` in `/etc/hosts`.
-- **Validation:** pending. `hostname` should print `node3`, and the login screen should show `node3 login:` after a restart.
+- **Resolution:** `sudo hostnamectl set-hostname node3`, then replaced `node4` with `node3` in `/etc/hosts`.
+- **Validation:** on 2027-01-01 the prompt showed `khanaariz@node3`.
+- **Outcome:** resolved.
 - **Lesson:** check the hostname as well as the address after every install.
+
+## ISSUE-009: Two commands typed on one line
+
+- **Date identified:** 2027-01-01
+- **Category:** Command usage
+- **Expected:** the Ollama installer runs.
+- **Actual:** `sh: 0: cannot open ollama: No such file`, and on the second try also `curl: (23) Failure writing output to destination`.
+- **Investigation:** the screen showed the install command and the model command typed as one line: `curl -fsSL https://ollama.com/install.sh | sh ollama run granite4.1:3b --verbose`. The first attempt also had a lowercase `l` in `-fsSL` and spaces inside `granite4.1:3b`.
+- **Root cause:** everything after `sh` was treated as input for `sh`, so it tried to open a file named `ollama` and stopped reading the download.
+- **Resolution:** ran the two commands separately, pressing Enter after each. The install line ends at `| sh`.
+- **Validation:** the installer finished with "Install complete".
+- **Lesson:** when instructions show commands in separate blocks, run them one at a time, and wait for each to finish. Letter case and spaces matter.
 
 ## Template
 

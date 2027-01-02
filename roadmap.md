@@ -14,10 +14,10 @@ Status is based only on what has actually been done and checked.
 | Install Ubuntu on node3 | Done 2026-12-25, logged in; named node4 by mistake (ISSUE-008) |
 | node5 | Left out (DEC-004) |
 | Move nodes to the new router's addresses | Done 2026-12-31 (ISSUE-007) |
-| Fix node3's hostname | Planned (ISSUE-008) |
+| Fix node3's hostname | Done 2027-01-01 (ISSUE-008) |
 | Reach every node from the laptop | Done 2026-12-31 |
-| Names in `/etc/hosts` on every node | Not started |
-| Firewall on every node | Not started |
+| Names in `/etc/hosts` on every node | In progress |
+| Firewall on every node | In progress: node1 done |
 | node4 stays awake with the lid closed | Not confirmed |
 | Record each node's memory | Not started |
 
@@ -25,7 +25,8 @@ Status is based only on what has actually been done and checked.
 
 | Task | Status |
 |---|---|
-| Install Ollama on node1 and run a small model | Not started |
+| Install Ollama on node1 | Done 2027-01-01 |
+| Run a small model on node1 | Next |
 | First speed test (EXP-001) | Not started |
 | Family chat page (Open WebUI) | Not started |
 | Answer from our own documents | Not started |
